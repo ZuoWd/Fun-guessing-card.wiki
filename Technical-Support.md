@@ -1,0 +1,3 @@
+The game begins: there are 26 cards in total. The first two cards are dealt. Here Two cards are cards that need to be guessed by the player, and then the remaining two sides Divide them equally, 12 for each. At random, one party begins to ask or guess the cards. Ask: which one can ask at will If the opponent has any cards, you can ask yourself if they have. The opponent can only answer Yes or no, then change to ask or guess. Guessing card: guessing the right one A bottom card is a victory. Tips:The heart of the game is that you can ask your own card to make the other side think you are There should be no other side asked that is the card.
+
+please contact customer service immediately. ganlianwei1982ys@163.com
